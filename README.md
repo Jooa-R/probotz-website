@@ -1,6 +1,6 @@
 ﻿# Probotz project website
 
-Static HTML/CSS/JavaScript, using the existing Probotz palette and components. Probotz Consultancy Oy is a deliberately small home for personal software projects, experiments and infrastructure. DentalCharz is an ongoing side project; Falcon is a goodwill website project for a local club.
+Static HTML/CSS/JavaScript, using the existing Probotz palette and components. Probotz Consultancy Oy is a deliberately small home for personal software projects, experiments and infrastructure. DentalCharz is an ongoing side project; Falcon is a goodwill website project for a local club; Tandn is a multilingual dental laboratory website.
 
 ## Edit and preview
 
@@ -14,7 +14,7 @@ Python uses only the standard library. There is no TypeScript project or Node bu
 
 ## Current structure
 
-- `/`: short introduction, DentalCharz and Falcon project cards, brief About and email contact.
+- `/`: short introduction, DentalCharz, Falcon and Tandn project cards, brief About and email contact.
 - `/dentalcharz.html`: detailed current workflows, illustrative preview, integrations and a development note. DS Core remains explicitly in development.
 - `/work.html#falcon`: concise Falcon portfolio entry, screenshot and external link; retained at the existing URL for compatibility.
 - `/about.html`: short personal description of the company's role alongside the owner's day job.
@@ -26,6 +26,8 @@ Python uses only the standard library. There is no TypeScript project or Node bu
 Navigation is Projects, DentalCharz, About and Contact. DentalCharz login remains on its page and in the footer. Agency/service lists, customer-acquisition copy, qualification prompts and sales CTAs have been removed. Metadata, structured data and the social preview use the same small-project positioning.
 
 ## Assets
+
+- `assets/tandn-social.png`: Tandn's public 1200 ? 630 branded social preview, downloaded from `https://tandn.fi/social.png`. The portfolio description reflects the Finnish, Swedish and English content on the public website; this image is a brand preview, not a website screenshot.
 
 - `assets/falcon-home.png`: retained real 1440 × 1080 screenshot captured from the supplied development site, `https://zealous-ground-0b3ac8a03.7.azurestaticapps.net/`, during the earlier revision. The standalone project page identifies it as a development capture. Public links now use `https://jousiammuntaseurafalcon.fi/`, as requested by the owner.
 - DentalCharz: retained HTML workflow illustration, explicitly labelled as an illustration rather than an application screenshot. No genuine application screenshots were present in the repository.
